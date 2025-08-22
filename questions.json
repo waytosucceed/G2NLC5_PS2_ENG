@@ -1,0 +1,101 @@
+{
+  "heading": "Singular and Plural (writing)",
+  "topics": [
+    {
+      "heading": "Writing Activity",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Baby:" },
+            { "operand": "" }
+          ],
+          "answer": ["baby:","babies"]
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Child:" },
+            { "operand": "" }
+          ],
+          "answer": ["child:","children"]
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Mouse:" },
+            { "operand": "" }
+          ],
+          "answer": ["mouse:","mice"]
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Apple:" },
+            { "operand": "" }
+          ],
+          "answer": ["apple:","apples"]
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Garden:" },
+            { "operand": "" }
+          ],
+          "answer": ["garden:","gardens"]
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Man:" },
+            { "operand": "" }
+          ],
+          "answer": ["man:","men"]
+  },
+  {
+    "questionNo": 7,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Foot:" },
+            { "operand": "" }
+          ],
+          "answer": ["foot:","feet"]
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Potato:" },
+            { "operand": "" }
+          ],
+          "answer": ["potato:","potatoes"]
+  },
+  {
+    "questionNo": 9,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Thing:" },
+            { "operand": "" }
+          ],
+          "answer": ["thing:","things"]
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the correct letter to make a new plural word:",
+    "input": [
+            { "operand": "Fruit:" },
+            { "operand": "" }
+          ],
+          "answer": ["fruit:","fruits"]
+  }
+]
+
+    }
+  ]
+}
